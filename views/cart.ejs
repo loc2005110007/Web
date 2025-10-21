@@ -1,0 +1,8 @@
+<% layout('layout') %>
+<h2>Giỏ hàng</h2>
+<ul>
+  <% cart.forEach(item => { %>
+    <li><%= item.name %> - <%= item.price %>đ</li>
+  <% }) %>
+</ul>
+<a href="/">Tiếp tục mua hàng</a>

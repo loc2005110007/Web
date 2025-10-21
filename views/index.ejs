@@ -1,0 +1,15 @@
+<% layout('layout') %>
+<h2>Sản phẩm mới</h2>
+<ul>
+  <% products.forEach(p => { %>
+    <li>
+      <img src="<%= p.image %>" width="100">
+      <a href="/product/<%= p.id %>"><%= p.name %></a>
+      <p>Giá: <%= p.price %>đ</p>
+      <form action="/add-to-cart" method="POST">
+        <input type="hidden" name="id" value="<%= p.id %>">
+        <button type="submit">Thêm vào giỏ</button>
+      </form>
+    </li>
+  <% }) %>
+</ul>

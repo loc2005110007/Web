@@ -1,0 +1,8 @@
+<% layout('layout') %>
+<h2><%= product.name %></h2>
+<img src="<%= product.image %>" width="200">
+<p>Giá: <%= product.price %>đ</p>
+<form action="/add-to-cart" method="POST">
+  <input type="hidden" name="id" value="<%= product.id %>">
+  <button type="submit">Thêm vào giỏ</button>
+</form>

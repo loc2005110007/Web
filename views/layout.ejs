@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Shop Bán Hàng</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <h1><a href="/">SHOP BÁN HÀNG</a></h1>
+    <a href="/cart">Giỏ hàng (<%= cart ? cart.length : 0 %>)</a>
+    <hr>
+  </header>
+  <main>
+    <%- body %>
+  </main>
+</body>
+</html>
